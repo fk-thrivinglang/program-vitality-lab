@@ -1,0 +1,41 @@
+[
+  {
+    "id": "legacy_r1",
+    "name": "Legacy Flagship R1 Department",
+    "tagline": "Strong prestige and tenured faculty, but rigid curricula and declining lower-division enrollments.",
+    "budget": 65000,
+    "capacity": 100,
+    "stats": {
+      "enrollment": 52,
+      "faculty": 68,
+      "relevance": 48,
+      "belonging": 50
+    }
+  },
+  {
+    "id": "regional_state",
+    "name": "Struggling Regional State Program",
+    "tagline": "Under pressure from administration to justify credit hours with lean staffing and tight budgets.",
+    "budget": 40000,
+    "capacity": 85,
+    "stats": {
+      "enrollment": 38,
+      "faculty": 44,
+      "relevance": 40,
+      "belonging": 55
+    }
+  },
+  {
+    "id": "interdisciplinary_hub",
+    "name": "Growing Interdisciplinary Hub",
+    "tagline": "High energy and strong campus partnerships, but vulnerable to burnout and uneven advising.",
+    "budget": 55000,
+    "capacity": 95,
+    "stats": {
+      "enrollment": 62,
+      "faculty": 54,
+      "relevance": 72,
+      "belonging": 64
+    }
+  }
+]

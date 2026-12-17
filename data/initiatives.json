@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curriculum_refresh",
+    "title": "Revamp Gateway 101–102 Curriculum",
+    "tag": "Pedagogy",
+    "cost": 10000,
+    "energy": 25,
+    "summary": "Shift intro courses toward task-based, culturally authentic projects and transparent assessment.",
+    "immediate": { "faculty": -4, "belonging": 5 },
+    "delayed": { "turns": 2, "effects": { "enrollment": 9, "relevance": 7, "belonging": 6 } }
+  },
+  {
+    "id": "community_partnerships",
+    "title": "Launch Local Community & Internship Track",
+    "tag": "Relevance",
+    "cost": 8000,
+    "energy": 20,
+    "summary": "Connect intermediate students with local nonprofits, clinics, or small businesses.",
+    "immediate": { "relevance": 8, "belonging": 6 },
+    "delayed": { "turns": 2, "effects": { "enrollment": 5, "relevance": 6 } }
+  },
+  {
+    "id": "faculty_workload_charter",
+    "title": "Co-Author Transparent Workload Charter",
+    "tag": "Sustainability",
+    "cost": 4000,
+    "energy": 15,
+    "summary": "Audit invisible labor, rotate high-drain service roles, and protect instructional prep time.",
+    "immediate": { "faculty": 12, "belonging": 3 },
+    "delayed": { "turns": 1, "effects": { "faculty": 5 } }
+  },
+  {
+    "id": "cross_campus_micro",
+    "title": "Create Languages-for-Professions Micro-Credential",
+    "tag": "Growth",
+    "cost": 12000,
+    "energy": 25,
+    "summary": "Partner with Business, Nursing, or Engineering on a stackable 9-credit badge.",
+    "immediate": { "relevance": 6, "faculty": -3 },
+    "delayed": { "turns": 2, "effects": { "enrollment": 10, "relevance": 10, "budget": 5000 } }
+  },
+  {
+    "id": "student_cohort_events",
+    "title": "Fund Peer Mentoring & Language Tables",
+    "tag": "Belonging",
+    "cost": 5000,
+    "energy": 10,
+    "summary": "Pay student ambassadors to host low-stakes conversation hours and welcome events.",
+    "immediate": { "belonging": 10, "enrollment": 3 },
+    "delayed": { "turns": 1, "effects": { "belonging": 5, "enrollment": 4 } }
+  },
+  {
+    "id": "data_storytelling",
+    "title": "Build Alumni & Outcome Dashboard for Dean",
+    "tag": "Advocacy",
+    "cost": 6000,
+    "energy": 15,
+    "summary": "Pair retention metrics with alumni career stories to reframe the program's ROI.",
+    "immediate": { "relevance": 9 },
+    "delayed": { "turns": 2, "effects": { "budget": 10000, "relevance": 4 } }
+  }
+]

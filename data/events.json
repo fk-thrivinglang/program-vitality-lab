@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gen_ed_review",
+    "title": "General Education Requirement Review",
+    "category": "Policy",
+    "description": "The Faculty Senate forms a task force proposing to replace the language requirement with a broader 'global competency' menu.",
+    "effects": { "relevance": -8, "faculty": -6 },
+    "prompt": "How will you position your program's value beyond requirement-driven seats?"
+  },
+  {
+    "id": "dean_budget_cut",
+    "title": "Mid-Year Instructional Budget Recission",
+    "category": "Finance",
+    "description": "Lower-than-projected university enrollments trigger a 10% across-the-board trim to discretionary operating funds.",
+    "effects": { "budget": -8000, "faculty": -5 },
+    "prompt": "Protect core teaching vitality without quietly adding unpaid service."
+  },
+  {
+    "id": "heritage_surge",
+    "title": "Unexpected Heritage Learner Surge",
+    "category": "Students",
+    "description": "Advising flags a wave of incoming heritage speakers who feel either over-qualified for 101 or intimidated by upper-level literature seminars.",
+    "effects": { "enrollment": 6, "belonging": -6 },
+    "prompt": "Enrollments are up, but belonging drops if placement and courses don't fit."
+  },
+  {
+    "id": "adjunct_shortage",
+    "title": "Last-Minute Lecturer Departure",
+    "category": "Staffing",
+    "description": "A contingent colleague accepts a full-time role elsewhere two weeks before classes start, leaving two gateway sections uncovered.",
+    "effects": { "faculty": -10, "capacity": -10 },
+    "prompt": "Absorbing the sections internally saves money but drains energy."
+  },
+  {
+    "id": "study_abroad_cost",
+    "title": "Rising Study Abroad Costs",
+    "category": "Access",
+    "description": "Airfare and housing spikes push your flagship summer program out of reach for Pell-eligible students.",
+    "effects": { "belonging": -5, "relevance": -4 },
+    "prompt": "Consider virtual exchanges or micro-grants to keep global access equitable."
+  },
+  {
+    "id": "ai_translation_panic",
+    "title": "AI Translation Policy Debate",
+    "category": "Pedagogy",
+    "description": "Colleagues are sharply divided on how to handle generative AI in homework and assessments, causing friction in department meetings.",
+    "effects": { "faculty": -5, "relevance": -3 },
+    "prompt": "Unchecked conflict lowers morale; clear, proficiency-first framing builds relevance."
+  }
+]
