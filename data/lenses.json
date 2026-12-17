@@ -1,0 +1,14 @@
+[
+  {
+    "id": "access",
+    "name": "Access Lens",
+    "description": "Prioritizes multiple points of access for students, accessibility to the curriculum, and multiple pathways and options across assessment, prerequisites, prior educational experiences, information, and mentorship.",
+    "watchFor": "Are students finding clear entry pathways, fair placement, and mentorship—or hitting rigid barriers and hidden bottlenecks?"
+  },
+  {
+    "id": "proficiency",
+    "name": "Proficiency Lens",
+    "description": "Emphasizes looking at curricula that foreground linguistic proficiency in the target language.",
+    "watchFor": "Are changes building genuine target-language proficiency and coherent progression, or adding surface activity without instructional depth?"
+  }
+]
